@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.5.9 (December 2026)
+
+### Server
+
+New:
+
+- You might not have noticed, but there is also an app for your Android TV, tablet or smartphone. Just go to [casazapp.tv/app](https://casazapp.tv/app) and download the latest version directly. Connect the app to your server easily and continue where you left off in your browser. More information is available [here](https://casazapp.tv/docs/android.html).
+
+Fixed:
+
+- Channel logos were missing for programmes in the search results
+- Small bugfixes
+
+### Android app
+
+New:
+
+- Search everywhere on phone and tablet: channels, programmes, movies, series and recordings, with the search button on Home
+- Without a server: movies and series by category
+- Without a server: refresh channels, movies and series separately
+- Without a server: subtitles from the file, with a preferred language, or add your own subtitle file
+- Without a server: the app now shows what CasaZapp TV server adds
+
+Fixed:
+
+- Movies from large playlists did not load without a server
+- The search field in TV Channels jumped and lost the cursor while typing
+- The login token for your server could be sent to other websites when loading channel logos. It now only goes to your own server
+- On TV, the remote could move behind the "Close app" window
+- Small bugfixes
+
+<sub>CasaZapp TV is continuously in development. If you have any ideas, feature requests or bugs, report them on [GitHub](https://github.com/QuadNL/CasaZapp-TV-release/issues).</sub>
+
 ## 0.5.8 (October 2026)
 
 ### Server
