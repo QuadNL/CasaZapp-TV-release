@@ -27,8 +27,8 @@ Fixed:
 
 - Movies from large playlists did not load without a server
 - The search field in TV Channels jumped and lost the cursor while typing
-- The login token for your server could be sent to other websites when loading channel logos. It now only goes to your own server
 - On TV, the remote could move behind the "Close app" window
+- Security fixes
 - Small bugfixes
 
 <sub>CasaZapp TV is continuously in development. If you have any ideas, feature requests or bugs, report them on [GitHub](https://github.com/QuadNL/CasaZapp-TV-release/issues).</sub>
